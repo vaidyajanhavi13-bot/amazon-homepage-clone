@@ -1,182 +1,218 @@
 *{
-    margin: 0;
-    border: border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-color: #cccccc;
+}
+.background11 img{
+    width: 100%; 
 }
 .navbar{
     width: 100%;
     height: 80px;
     background-color: #0F1111;
     display: flex;
+    align-items: center;
     color: white;
+    padding: 0 15px;
+}
+.azlogo{
+    display: flex;
+    align-items: center;
+    margin-right: 40px;
+    padding: 8px 10px;
 }
 .azlogo img{
-    height: 65px;
-    width: 132px;
-    margin-top: 6px;
-    margin-left: 50px ;
+    height: 75px;
+    width: 150px;
     padding: 1px;
     border: 1.5px solid transparent;
+    cursor: pointer;
+    transition: border 0.2s;
 }
-.azlogo img:hover{
-    border: 1.5px solid white;
-}
-
-/*box2*/
-
 .deliver{
-  margin-left: 50px;
-  margin-top: 18px;
-  height: 54px;
-  border: 1.5px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    padding: 10px 15px;
+    margin-right: 40px;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    transition: border 0.2s;
+    border-radius: 3px;
+    min-width: 120px;
 }
 .deliver i{
     color: white;
+    font-size: 20px;
 }
 .a{
     color: #cccccc;
-    font-size: 16px;
-    margin-left: 19px;
+    font-size: 15px;
 }
 .b{
     font-size: 18px;
-    margin-left: 9px;
+    color: white;
 }
 .add-icon{
     display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
 }
-.deliver:hover{
-    border: 1.5px solid white;
-}
-
-/* box3*/
-
 .nav-search{
-     display: flex; 
-     height: 42px;
-     margin-left: 50px;
-     margin-top: 19px;
+    display: flex;
+    height: 44px;
+    flex: 1;
+    min-width: 350px;
+    max-width: 650px;
+    align-items: center;
+    margin-right: 40px;
 }
 .sea{
     color: #0F1111;
-    font-size: 14px;
+    font-size: 15px;
     background-color: #cccccc;
-    padding: 3px;  
+    padding: 10px 8px;
+    height: 100%;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius:4px 0 0 4px;
 }
-.drop{
-    height: 200px;
-    width: 500px;
-    background-color: white;
-    color: #0F1111;
-}
-
 .sea2{
-    font-size: 17px;
+    font-size: 15px;
+    flex: 1;
+    height: 100%;
+    padding: 10px 12px;
+    border: none;
+}
+.sea2::placeholder{
+    color: #999;
+}
+.sea2:focus{
+    outline: none;
+    background-color: #fff;
 }
 .search-icon{
-    height: 42px;
-    width: 45px;
-    text-align: center;
+    height: 100%;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: rgb(235, 201, 29);
-    border-radius: 4px;
+    border-radius:0 4px 4px 0;
+    cursor:pointer;
+}
+.search-icon:hover{
+    background-color: rgb(220, 185, 0);
 }
 .search-icon i{
-    margin-top: 12px;
-    font-size: 22px;
+    font-size: 20px;
     color: black;
 }
-
-/*box 4*/
 .hello{
-    margin-left: 60px;
-    margin-top: 16px;
-    border: 1.5px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    padding: 12px 15px;
+    margin-right: 35px;
+    transition: border 0.2s;
+    border-radius: 3px;
+    min-width: 110px;
 }
 .c{
-    font-size: 22px;
+    font-size: 15px;
+    color: white;
+    line-height: 1;
 }
 .d{
     color: #cccccc;
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
 }
-.hello:hover{
-    border: 1.5px solid white;
-    height: 47px;
-}
-.e{
-    margin-left: 125px;
-    margin-top: -18px;
-}
-
-/*box 5*/
 .return{
-    margin-left: 60px;
-    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    padding: 12px 15px;
+    margin-right: 35px;
     border: 1.5px solid transparent;
-}
-.ret{
-    
-    color: #cccccc;
-    font-size: 16px;
-
-}
-.ret1{
-    font-size: 20px;
+    cursor: pointer;
+    transition: border 0.2s;
+    border-radius: 3px;
+    min-width: 95px;
 }
 .return:hover{
     border: 1.5px solid white;
-    height: 45px;
+}
+.ret{
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1;
+}
+.ret1{
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+    line-height: 1;
+}
+.cart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 12px 15px;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    transition: border 0.2s;
+    border-radius: 3px;
+    min-width: 80px;
+}
+.hello:hover,
+.return:hover,
+.cart:hover,
+.azlogo img:hover,
+.deliver:hover {
+    box-shadow: inset 0 0 0 1.5px white;
 }
 
-/*box 6*/
-.cart{
-    margin-left: 60px;
-    margin-top: 16px;
-    border: 1.5px solid transparent;
-}
 .cart i{
     font-size: 25px;
+    color: white;
 }
 .cart1{
-    font-size: 18px;
+    font-size: 15px;
     color: #cccccc;
-}
-.cart:hover{
-    border: 1.5px solid white;
-    height: 48px;
-}
-
-
-/* body */
-.body{
-    background-color: #cccccc;
-}
-.background11 img{
-    width: 100%; 
+    margin: 0;
+    line-height: 1;
 }
 .hori{
     display: flex;
     margin-top: -210px;
 }
- .sec1 {
+.sec1 {
     height:460px;
     width:460px;
     background-color: white;
     border: 5px solid black;
-    margin-left: 20px;
+    margin-left: 40px;
     border-radius: 10px;
 }
- .he h1{
+.he h1{
      margin-left: 20px;
      text-align: center;
      padding-top: 10px; 
 }
-
-
 .left-col, .right-col {
     float: left;
     width: 50%;
 }
-
 .left-col div, .right-col div {
     margin-top: 30px;
     margin-left: 20px;
@@ -184,7 +220,6 @@
 .home4{
     margin-top: 20px;
 }
-
 .sec2 {
     height:460px;
     width:460px;
@@ -192,15 +227,8 @@
     border: 5px solid black;
     margin-left: 20px;
     border-radius: 10px;
-    /* float: left; */
 }
- .he h1{
-     margin-left: 20px;
-     text-align: center;
-     padding-top: 10px;
-}
-
- .left-col1, .right-col1 {
+.left-col1, .right-col1 {
     float: left;
     width: 50%;
 }
@@ -214,7 +242,6 @@
 .error2{
     margin-top: 20px;
 }
-
 .sec3 {
     height:460px;
     width:460px;
@@ -223,21 +250,6 @@
     border-radius: 15px;
     margin-left: 500px;
     margin-top: -52px;
-   
-}
- .he h1{
-     margin-left: 20px;
-     text-align: center;
-     padding-top: 10px;
-}
-
-  .left-col1, .right-col1 {
-    float: left;
-    width: 50%;
-}
-.left-col1 div, .right-col1 div {
-    margin-top: 30px;
-    margin-left: 20px;
 }
 .error3{
     margin-top: 20px;
@@ -245,8 +257,6 @@
 .error4{
     margin-top: 20px;
 }
-
-
 .bigbox{
     height: 310px;
     width: 1490px;
@@ -267,9 +277,11 @@
 }
 .product{
     margin-top: 30px;
-    margin-left: 23px;
+    margin-left: 40px;
 }
-
+.bigbox img:nth-of-type(7){
+    display: none;
+}
 .bigbox2{
     height: 310px;
     width: 1490px;
@@ -292,7 +304,6 @@
     margin-top: 30px;
     margin-left: 39px;
 }
-
 .bigbox3{
     height: 450px;
     width: 100%;
@@ -364,7 +375,6 @@
 }
 .ti{
     height: 160px;
-    /* width: 90px; */
     margin-left: 80px;
     margin-top: 10px;
 }
@@ -382,8 +392,8 @@
     height: 160px;
     margin-left: 60px;
     margin-top: 10px;
+  
 }
-
 .bigbox4{
     height: 310px;
     width: 1490px;
@@ -406,8 +416,6 @@
     margin-top: 30px;
     margin-left: 39px;
 }
-
-
 .bigbox5{
     height: 310px;
     width: 1490px;
@@ -441,7 +449,6 @@
     margin-bottom: 10px;
     margin-left:605px;
     border-radius: 40px;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -459,9 +466,7 @@
     text-align: center;
 }
 
-
-footer
-.footer{
+footer{
     margin-top: 20px;
 }
 .back{
@@ -509,3 +514,4 @@ footer
     font-size: 12px;
     padding-bottom: 20px;
 }
+
