@@ -6,7 +6,7 @@ A simple **Amazon Homepage Clone** built using **HTML5** and **CSS3** for practi
 
 ---
 
-## ✨ Features
+## Features
 
 - Amazon-inspired homepage design
 - Navigation bar
@@ -19,7 +19,7 @@ A simple **Amazon Homepage Clone** built using **HTML5** and **CSS3** for practi
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 - HTML5
 - CSS3
@@ -27,7 +27,7 @@ A simple **Amazon Homepage Clone** built using **HTML5** and **CSS3** for practi
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 amazon-homepage-clone/
@@ -39,7 +39,7 @@ amazon-homepage-clone/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Clone the repository:
 
@@ -53,20 +53,22 @@ git clone https://github.com/vaidyajanhavi13-bot/amazon-homepage-clone.git
 
 ---
 
-## 📸 Screenshot
+## Screenshot
 
 ## Home Page 
 ![Home Page](images/home-page.png)
+<br>
 
 ## Products Section 
 ![Products Section](images/products-section.png)
+<br>
 
 ## Footer
 ![Footer](images/footer.png)
 
 ---
 
-## 🎯 What I Learned
+## What I Learned
 
 - Structuring web pages using HTML
 - Styling with CSS
@@ -77,13 +79,13 @@ git clone https://github.com/vaidyajanhavi13-bot/amazon-homepage-clone.git
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is created for **educational and practice purposes only**. It is a frontend clone inspired by Amazon and is not affiliated with or endorsed by Amazon.
 
 ---
 
-## 👩‍💻 Author 
+## Author 
 
 **Janhavi Vaidya**
 
